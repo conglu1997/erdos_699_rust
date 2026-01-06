@@ -1,0 +1,9 @@
+{
+  "anomalies_written": 8,
+  "max_seen": 10000000,
+  "n_max": 10000000,
+  "n_min": 4,
+  "rows_seen": 9999997,
+  "rows_written": 8,
+  "stopped_early": false
+}

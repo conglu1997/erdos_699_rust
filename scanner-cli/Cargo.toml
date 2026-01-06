@@ -1,0 +1,18 @@
+[package]
+name = "scanner-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+clap = { workspace = true, features = ["derive"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+scanner-core = { path = "../scanner-core" }
+crossbeam-channel = "0.5"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+
+[dev-dependencies]
+assert_cmd = "2"
+tempfile = "3"
+serde_json = { workspace = true }
